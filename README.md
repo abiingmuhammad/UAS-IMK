@@ -10,3 +10,9 @@ LINK DRIVE BERISI WEB DAN DOCS
 
 LINK YUTUB 
 https://youtu.be/r6n9w2Ex7Fs?si=XoSP7UjGTLfid1Q7
+
+
+
+
+TAUTAN ONLINE PROJEC WEB
+https://web-mocha-omega-yra0zrlafn.vercel.app/
